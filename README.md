@@ -1,30 +1,24 @@
-      margin: EdgeInsets.only(
-          top: 10,
-          bottom: 10,
-          left: 10,
-      ),
-      decoration: BoxDecoration(
-        color: AppColor.card,
-        borderRadius: BorderRadius.circular(AppConstants.borderRadius),
-        boxShadow: [
-          BoxShadow(
-            color: AppColor.mainColor.withOpacity(0.5),
-            spreadRadius: 1,
-            blurRadius: 7,
-            offset: const Offset(0, 1),
-          ),
-        ],
-        border: Border(
-          bottom: BorderSide(color: AppColor.border),
-        ),
-      ),
-      clipBehavior: Clip.antiAliasWithSaveLayer,
+# Fruit Hub — Store Dashboard
 
+The admin side of the Fruit Hub grocery ordering app: what the shop uses to manage products, orders and customers.
 
+## What it does
 
+- Products and categories
+- Orders and order status
+- Customers
+- Receipt printing
+- Reports
 
-      effect: const ShimmerEffect(
-        baseColor: Color(0xFF2A2A2A),
-        highlightColor: Color(0xFF3A3A3A),
-        duration: Duration(milliseconds: 1200),
-      ),
+## Built with
+
+Flutter and Dart, Cubit (Bloc) for state management, Firebase (Authentication and Cloud Firestore), provider.
+
+## Running it
+
+```
+flutter pub get
+flutter run
+```
+
+The app expects a Firebase project of its own; add your `google-services.json` and `firebase_options.dart` before running it.
